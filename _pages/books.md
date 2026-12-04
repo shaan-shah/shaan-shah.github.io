@@ -252,6 +252,8 @@ I've recently begun compiling a collection of my favorite reads. This list is a 
 + Red Rising Saga Books 1 to 3 - Pierce Brown
 + There Is No Antimemetics Division - qntm
 + Scum Villain's Self-Saving System - Mo Xiang Tong Xiu
++ The Name of the Wind - Patrick Rothfuss
++ The Wise Man's Fear - Patrick Rothfuss
 
 
 
