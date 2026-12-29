@@ -1,34 +1,11 @@
-<!doctype html>
-<html lang="{{ site.lang }}">
-  <head>
-    {% include metadata.html %}
-    <link rel="canonical" href="{{ page.url | absolute_url }}">
-    <link rel="stylesheet" href="{{ '/assets/css/about.css' | relative_url | bust_file_cache }}">
-  </head>
-  <body>
-    <nav aria-label="Main">
-      <a href="{{ '/' | relative_url }}" aria-current="page">About</a>
-      <a href="{{ '/readinglist/' | relative_url }}">Reading list</a>
-      <a href="{{ '/publications/' | relative_url }}">Publications</a>
-      <a href="{{ '/cv/' | relative_url }}">CV</a>
-    </nav>
-
-    <main>
-      <h1>{{ site.first_name }} {{ site.last_name }}</h1>
-      <picture>
-        <source media="(max-width: 720px)" srcset="{{ '/assets/img/shaan-mobile.jpg' | relative_url }}">
-        <img src="{{ '/assets/img/shaan-lake.jpg' | relative_url }}" alt="{{ site.first_name }} {{ site.last_name }} by the lake" width="642" height="732">
-      </picture>
-      {{ content }}
-    </main>
-
-    <footer>
-      <a href="mailto:{{ site.email | encode_email }}">Email</a>
-      <span aria-hidden="true">/</span>
-      <a href="https://scholar.google.com/citations?user={{ site.scholar_userid }}">Google Scholar</a>
-      <span aria-hidden="true">/</span>
-      <a href="https://www.linkedin.com/in/{{ site.linkedin_username }}">LinkedIn</a>
-    </footer>
-    {% include scripts/analytics.html %}
-  </body>
-</html>
+---
+layout: personal
+---
+<div class="about">
+  <h1>{{ site.first_name }} {{ site.last_name }}</h1>
+  <picture>
+    <source media="(max-width: 720px)" srcset="{{ '/assets/img/shaan-mobile.jpg' | relative_url }}">
+    <img src="{{ '/assets/img/shaan-lake.jpg' | relative_url }}" alt="{{ site.first_name }} {{ site.last_name }} by the lake" width="642" height="732">
+  </picture>
+  {{ content }}
+</div>

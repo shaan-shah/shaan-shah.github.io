@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="{{ site.lang }}">
+  <head>
+    {% include metadata.html %}
+    <link rel="canonical" href="{{ page.url | absolute_url }}">
+    <link rel="stylesheet" href="{{ '/assets/css/personal.css' | relative_url | bust_file_cache }}">
+    {% if page.url == '/' %}
+      <link rel="stylesheet" href="{{ '/assets/css/about.css' | relative_url | bust_file_cache }}">
+    {% endif %}
+  </head>
+  <body>
+    <nav id="top" aria-label="Main">
+      <a href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>About</a>
+      <a href="{{ '/readinglist/' | relative_url }}"{% if page.url == '/readinglist/' %} aria-current="page"{% endif %}>Reading list</a>
+      <a href="{{ '/publications/' | relative_url }}">Publications</a>
+      <a href="{{ '/cv/' | relative_url }}">CV</a>
+    </nav>
+
+    <main>
+      {{ content }}
+    </main>
+
+    <footer>
+      <a href="mailto:{{ site.email | encode_email }}">Email</a>
+      <span aria-hidden="true">/</span>
+      <a href="https://scholar.google.com/citations?user={{ site.scholar_userid }}">Google Scholar</a>
+      <span aria-hidden="true">/</span>
+      <a href="https://www.linkedin.com/in/{{ site.linkedin_username }}">LinkedIn</a>
+    </footer>
+    {% include scripts/analytics.html %}
+  </body>
+</html>
