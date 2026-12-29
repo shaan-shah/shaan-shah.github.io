@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-description: Shaan Shah is a PhD student at UC San Diego studying how training data and optimization pressures shape the behavior of language models.
+description: Shaan Shah is a PhD student at UC San Diego studying how training data and optimization pressures shape the behaviour and generalization of language models.
 ---
 
 <p class="intro">
@@ -10,7 +10,7 @@ description: Shaan Shah is a PhD student at UC San Diego studying how training d
 </p>
 
 <p class="interests">
-  I study how training data and optimization pressures shape the behavior of <span class="together">language models</span>.
+  I study how training data and optimization pressures shape the behaviour and generalization of <span class="together">language models</span>.
   More broadly, I am interested in the science of deep learning, particularly the interplay between pretraining and <span class="together">post-training (especially <abbr title="reinforcement learning">RL</abbr>).</span>
 </p>
 
@@ -26,11 +26,11 @@ description: Shaan Shah is a PhD student at UC San Diego studying how training d
     <a href="https://proceedings.iclr.cc/paper_files/paper/2026/hash/8611049567e7339a88fc68a06100fac1-Abstract-Conference.html" title="Representational Alignment Across Model Layers and Brain Regions with Multi-Level Optimal Transport · ICLR 2026">how these representations compare across models</a>
     and <a href="https://proceedings.iclr.cc/paper_files/paper/2026/hash/9a9f4e15ad0d680429a3e0570a96f763-Abstract-Conference.html" title="Safety Subspaces are Not Linearly Distinct: A Fine-Tuning Case Study · ICLR 2026">how language models encode <span class="together">safety-related behaviors</span></a>.
   </p>
-  <p>
+  <p class="education">
     I started my PhD working on materials for <span class="together">low-power</span> computing
     (<a class="together" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12333431/" title="Kelvin Probe Force Microscopy Imaging of Plasticity in Hydrogenated Perovskite Nickelate Multilevel Neuromorphic Devices">ACS Nano</a>,
-    <a class="together" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13106037/" title="Protonic nickelate device networks for spatiotemporal neuromorphic computing">Nature Nanotechnology</a>) before shifting my focus to studying model representations.
-    Prior to that, I completed my BTech in <span class="together">Electrical Engineering</span> at <span class="together">IIT Bombay</span>.
+    <a class="together" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13106037/" title="Protonic nickelate device networks for spatiotemporal neuromorphic computing">Nature Nanotechnology</a>) before shifting my focus to understanding <span class="together">model representations.</span>
+    <span class="together">Prior to that, I completed my</span> <span class="together">BTech in Electrical Engineering</span> <span class="together">at IIT Bombay.</span>
   </p>
   <p>
     Outside the lab, I enjoy playing squash, surfing, and hiking. I am also a certified <span class="together">open-water</span> scuba diver.
