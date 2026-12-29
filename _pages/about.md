@@ -11,7 +11,7 @@ description: Shaan Shah is a PhD student at UC San Diego studying how training d
 
 <p class="interests">
   I study how training data and optimization pressures shape the behaviour and generalization of <span class="together">language models</span>.
-  More broadly, I am interested in the science of deep learning, particularly the interplay between pretraining and <span class="together">post-training (especially <abbr title="reinforcement learning">RL</abbr>).</span>
+  <span class="together">More broadly, I am</span> interested in the science of deep learning, particularly the interplay between pretraining and <span class="together">post-training (especially <abbr title="reinforcement learning">RL</abbr>).</span>
 </p>
 
 <p class="work">My current work focuses on two directions I explored while visiting <a class="together" href="https://dlab.epfl.ch/">Prof. Bob West</a> and <a class="together" href="https://www.epfl.ch/labs/mlo/">Prof. Martin Jaggi</a> at EPFL <span class="together">this past fall:</span></p>
