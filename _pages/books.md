@@ -8,7 +8,7 @@ nav: true
 
 # {{ page.title }}
 
-A compilation of my favorite reads.
+A compilation of my favorite reads, in no particular order.
 
 ---
 ### non-fiction
