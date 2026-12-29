@@ -2,24 +2,40 @@
 layout: about
 title: about
 permalink: /
-profile:
-  align: right
-  image: ProfilePic.jpg
-  image_circular: false # crops the image to make it circular
-subtitle: "3rd-year PhD @ <a href='https://ucsd.edu/'>UC San Diego</a> · Previously: <a href='https://www.mit.edu/'>MIT</a> / <a href='https://mbzuai.ac.ae/'>MBZUAI</a> · <a href='https://www.iitb.ac.in/'>IIT Bombay</a> · <a href='https://iisc.ac.in/'>IISc</a>"
-news: false
-latest_posts: false
-selected_papers: false
-social: true
+description: Shaan Shah is a PhD student at UC San Diego studying how training data and optimization pressures shape the behavior of language models.
 ---
 
-I am a third-year PhD student at UC San Diego, working in the NeuroML Lab.  My research explores how large language models organize and transmit information, and how that mirrors the way the human brain processes the same inputs.
+<p class="intro">
+  I am a PhD student at <span class="together">UC San Diego</span>, <span class="advisor">advised by <a class="together" href="https://neuroml.wiki/author/meenakshi-khosla/">Meenakshi Khosla</a>.</span>
+</p>
 
-Previously, I have: <br>
-\- worked as a backend software engineer,  
-\- spent time on a trading desk at an investment bank,  
-\- researched materials and device physics for energy-efficient computing,    
-\- studied how post-training affects AI safety.  
+<p class="interests">
+  I study how training data and optimization pressures shape the behavior of <span class="together">language models</span>.
+  More broadly, I am interested in the science of deep learning, particularly the interplay between <span class="together">pretraining and <abbr title="reinforcement learning">RL</abbr>.</span>
+</p>
 
-Outside the lab, I enjoy squash, surfing, and hiking, and I am a certified open-water scuba diver. I also enjoy reading, checkout my reading list [here](https://shaan-shah.github.io/readinglist/)!  
+<div class="work">
+  <p>My recent work focuses on two <span class="together">research directions</span>:</p>
+  <ul>
+    <li>Designing pretraining data interventions to shape model personas and instill alignment from the beginning of training, with the goal of producing more robustly aligned downstream models.</li>
+    <li>Exploring training methods to improve model alignment during <span class="together">reinforcement learning</span>.</li>
+  </ul>
+</div>
 
+<div class="past">
+  <p>
+    My earlier work has explored
+    <a href="https://proceedings.iclr.cc/paper_files/paper/2026/hash/8611049567e7339a88fc68a06100fac1-Abstract-Conference.html" title="Representational Alignment Across Model Layers and Brain Regions with Multi-Level Optimal Transport · ICLR 2026">representational similarity across neural networks</a>
+    and <a href="https://proceedings.iclr.cc/paper_files/paper/2026/hash/9a9f4e15ad0d680429a3e0570a96f763-Abstract-Conference.html" title="Safety Subspaces are Not Linearly Distinct: A Fine-Tuning Case Study · ICLR 2026">mechanistic interpretability of <span class="together">language models</span></a>.
+  </p>
+  <p>
+    I started my PhD working on materials for <span class="together">low-power</span> computing
+    (<a class="together" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12333431/" title="Kelvin Probe Force Microscopy Imaging of Plasticity in Hydrogenated Perovskite Nickelate Multilevel Neuromorphic Devices">ACS Nano</a>,
+    <a class="together" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13106037/" title="Protonic nickelate device networks for spatiotemporal neuromorphic computing">Nature Nanotechnology</a>).
+    Before that, I received my BTech in <span class="together">Electrical Engineering</span> from <span class="together">IIT Bombay</span>.
+  </p>
+  <p>
+    Outside the lab, I enjoy playing squash, surfing, and hiking. I am also a certified <span class="together">open-water</span> scuba diver.
+    <span class="together">I keep</span> a <a href="{{ '/readinglist/' | relative_url }}">reading list</a> and am always happy to get <span class="together">book recommendations</span>!
+  </p>
+</div>

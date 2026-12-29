@@ -1,0 +1,146 @@
+/* Loaded only on the About page. */
+:root {
+  --ink: #162131;
+  --link: #185e94;
+  --line: #dfe5eb;
+  color-scheme: light;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  width: calc(100% - 80px);
+  max-width: 826px;
+  margin: 0 auto;
+  padding-bottom: 44px;
+  color: #283341;
+  background: white;
+  font: 400 17px/27px -apple-system, BlinkMacSystemFont, system-ui, "Segoe UI", sans-serif;
+  overflow-wrap: break-word;
+}
+
+h1, p, ul { margin: 0; }
+.together { white-space: nowrap; }
+abbr[title] { text-decoration: none; }
+
+a {
+  color: var(--link);
+  text-decoration: underline;
+  text-decoration-color: #b2c9dc;
+  text-underline-offset: 0.17em;
+  text-decoration-thickness: 1px;
+}
+a:hover, a:focus-visible { text-decoration-color: currentColor; }
+a:focus-visible { outline: 2px solid var(--link); outline-offset: 3px; }
+
+nav, footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  font-size: 15px;
+  line-height: 22px;
+}
+nav {
+  gap: 26px;
+  padding: 16px 0 12px;
+  margin-bottom: 32px;
+  border-bottom: 1px solid var(--line);
+}
+nav a, footer a { text-decoration: none; padding-block: 6px; }
+nav a { color: #515d6c; }
+nav a[aria-current] { font-weight: 600; color: var(--ink); }
+nav a:hover, footer a:hover { text-decoration: underline; color: var(--link); }
+
+main {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 214px;
+  grid-template-areas:
+    "name photo"
+    "intro photo"
+    "interests photo"
+    "work work"
+    "past past";
+  column-gap: 44px;
+  align-items: start;
+}
+
+h1 {
+  grid-area: name;
+  align-self: end;
+  margin-bottom: 14px;
+  color: var(--ink);
+  font-size: 40px;
+  line-height: 48px;
+  letter-spacing: -0.035em;
+}
+picture { grid-area: photo; align-self: center; }
+picture img { display: block; width: 100%; height: auto; border-radius: 8px; }
+.intro { grid-area: intro; align-self: center; margin-bottom: 13px; }
+.interests { grid-area: interests; text-wrap: balance; }
+.work { grid-area: work; margin-top: 24px; }
+ul { list-style: square; margin-top: 9px; padding-left: 23px; }
+li { padding-left: 3px; }
+li + li { margin-top: 8px; }
+li::marker { color: var(--link); font-size: 0.9em; }
+.past { grid-area: past; margin-top: 18px; }
+.past p + p { margin-top: 16px; }
+
+footer {
+  justify-content: center;
+  gap: 15px;
+  margin-top: 26px;
+  padding-top: 15px;
+  border-top: 1px solid var(--line);
+}
+footer span { color: #515d6c; opacity: 0.58; font-size: 0.92em; }
+
+@media (max-width: 860px) {
+  body { width: calc(100% - 56px); }
+  main { grid-template-columns: minmax(0, 1fr) 192px; column-gap: 30px; }
+}
+
+@media (max-width: 720px) {
+  body {
+    width: calc(100% - 42px);
+    max-width: 520px;
+    padding-bottom: 28px;
+    font-size: 16px;
+    line-height: 25px;
+  }
+  nav, footer { font-size: 14px; }
+  nav { padding: 6px 0 5px; margin-bottom: 20px; gap: 4px; justify-content: space-between; }
+  nav a, footer a { display: inline-flex; align-items: center; min-height: 44px; }
+  nav a:last-child { padding-left: 12px; }
+  main {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: "photo" "name" "intro" "interests" "work" "past";
+  }
+  picture { justify-self: center; width: min(37vw, 156px); }
+  picture img { aspect-ratio: 1; border-radius: 50%; }
+  h1 { margin: 13px 0 0; text-align: center; font-size: 32px; line-height: 39px; }
+  .intro { margin: 17px 0 15px; }
+  .advisor { white-space: nowrap; }
+  .work { margin-top: 18px; }
+  .work > p { text-wrap: balance; }
+  ul { padding-left: 16px; }
+  li { padding-left: 0; }
+  li + li { margin-top: 9px; }
+  .past { margin-top: 19px; }
+  .past p + p { margin-top: 15px; }
+  li, .past p { text-wrap: pretty; }
+  footer { margin-top: 23px; padding-top: 7px; gap: 11px; }
+}
+
+@media (max-width: 355px) {
+  body { width: calc(100% - 32px); }
+  nav { font-size: 13.5px; }
+  nav a:last-child { padding-left: 5px; }
+  footer { gap: 8px; }
+}
+
+@media (max-width: 315px) {
+  nav { font-size: 12.5px; }
+  .advisor, .together { white-space: normal; }
+}
