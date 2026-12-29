@@ -8,7 +8,7 @@ nav: true
 
 # {{ page.title }}
 
-I've recently begun compiling a collection of my favorite reads. This list is a work in progress, so please feel free to reach out to me via email/LinkedIn if you have any book recommendations! 
+A compilation of my favorite reads.
 
 ---
 ### non-fiction
