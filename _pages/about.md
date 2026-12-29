@@ -11,7 +11,7 @@ description: Shaan Shah is a PhD student at UC San Diego studying how training d
 
 <p class="interests">
   I study how training data and optimization pressures shape the behavior of <span class="together">language models</span>.
-  More broadly, I am interested in the science of deep learning, particularly the interplay between <span class="together">pretraining and <abbr title="reinforcement learning">RL</abbr>.</span>
+  More broadly, I am interested in the science of deep learning, particularly the interplay between pretraining and <span class="together">post-training (especially <abbr title="reinforcement learning">RL</abbr>).</span>
 </p>
 
 <p class="work">My current work focuses on two directions I explored while visiting <a class="together" href="https://dlab.epfl.ch/">Prof. Bob West</a> and <a class="together" href="https://www.epfl.ch/labs/mlo/">Prof. Martin Jaggi</a> at EPFL <span class="together">this past fall:</span></p>
@@ -22,15 +22,15 @@ description: Shaan Shah is a PhD student at UC San Diego studying how training d
 
 <div class="past">
   <p>
-    My earlier work has explored
-    <a href="https://proceedings.iclr.cc/paper_files/paper/2026/hash/8611049567e7339a88fc68a06100fac1-Abstract-Conference.html" title="Representational Alignment Across Model Layers and Brain Regions with Multi-Level Optimal Transport · ICLR 2026">representational similarity across neural networks</a>
-    and <a href="https://proceedings.iclr.cc/paper_files/paper/2026/hash/9a9f4e15ad0d680429a3e0570a96f763-Abstract-Conference.html" title="Safety Subspaces are Not Linearly Distinct: A Fine-Tuning Case Study · ICLR 2026">mechanistic interpretability of <span class="together">language models</span></a>.
+    Some of my earlier work explored how neural networks represent information. In particular, I studied
+    <a href="https://proceedings.iclr.cc/paper_files/paper/2026/hash/8611049567e7339a88fc68a06100fac1-Abstract-Conference.html" title="Representational Alignment Across Model Layers and Brain Regions with Multi-Level Optimal Transport · ICLR 2026">how these representations compare across models</a>
+    and <a href="https://proceedings.iclr.cc/paper_files/paper/2026/hash/9a9f4e15ad0d680429a3e0570a96f763-Abstract-Conference.html" title="Safety Subspaces are Not Linearly Distinct: A Fine-Tuning Case Study · ICLR 2026">how language models encode <span class="together">safety-related behaviors</span></a>.
   </p>
   <p>
     I started my PhD working on materials for <span class="together">low-power</span> computing
     (<a class="together" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12333431/" title="Kelvin Probe Force Microscopy Imaging of Plasticity in Hydrogenated Perovskite Nickelate Multilevel Neuromorphic Devices">ACS Nano</a>,
-    <a class="together" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13106037/" title="Protonic nickelate device networks for spatiotemporal neuromorphic computing">Nature Nanotechnology</a>).
-    Before that, I completed my BTech in <span class="together">Electrical Engineering</span> from <span class="together">IIT Bombay</span>.
+    <a class="together" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13106037/" title="Protonic nickelate device networks for spatiotemporal neuromorphic computing">Nature Nanotechnology</a>) before shifting my focus to studying model representations.
+    Prior to that, I completed my BTech in <span class="together">Electrical Engineering</span> at <span class="together">IIT Bombay</span>.
   </p>
   <p>
     Outside the lab, I enjoy playing squash, surfing, and hiking. I am also a certified <span class="together">open-water</span> scuba diver.
