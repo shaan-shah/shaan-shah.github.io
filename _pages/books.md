@@ -1,20 +1,17 @@
 ---
 layout: personal
 permalink: /readinglist/
-title: Reading list
-description: A collection of Shaan Shah’s favorite fiction and non-fiction books.
+title: reading list
+description: Shaan Shah’s reading list.
 nav: true
 ---
 
-# Reading list
+# {{ page.title }}
 
-I have recently begun compiling a collection of my favorite reads. This list is a work in progress, so please feel free to reach out to me via <a href="mailto:{{ site.email | encode_email }}">email</a> or <a href="https://www.linkedin.com/in/{{ site.linkedin_username }}">LinkedIn</a> if you have any <span class="together">book recommendations!</span>
+I've recently begun compiling a collection of my favorite reads. This list is a work in progress, so please feel free to reach out to me via email/LinkedIn if you have any book recommendations! 
 
-<header class="book-section" id="non-fiction">
-  <h2>Non-fiction</h2>
-  <a href="#fiction">Jump to fiction</a>
-</header>
-
+---
+### non-fiction
 + The Double Helix - James Watson
 + A Thousand Brains - Jeff Hawkins
 + The Selfish Gene - Richard Dawkins
@@ -137,11 +134,8 @@ I have recently begun compiling a collection of my favorite reads. This list is 
 + Situational Awareness: The Decade Ahead
 + The Ground Breaker - Kanwal Rekhi
 
-<header class="book-section" id="fiction">
-  <h2>Fiction</h2>
-  <a href="#top">Back to top</a>
-</header>
-
+---
+### fiction
 + Around the World in Eighty Days - Jules Verne
 + Dune - Frank Herbert
 + Death's End - Liu Cixin
@@ -262,3 +256,6 @@ I have recently begun compiling a collection of my favorite reads. This list is 
 + Scum Villain's Self-Saving System - Mo Xiang Tong Xiu
 + The Name of the Wind - Patrick Rothfuss
 + The Wise Man's Fear - Patrick Rothfuss
+
+
+

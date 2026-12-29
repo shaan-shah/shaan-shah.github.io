@@ -9,7 +9,7 @@
     {% endif %}
   </head>
   <body>
-    <nav id="top" aria-label="Main">
+    <nav aria-label="Main">
       <a href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>About</a>
       <a href="{{ '/readinglist/' | relative_url }}"{% if page.url == '/readinglist/' %} aria-current="page"{% endif %}>Reading list</a>
       <a href="{{ '/publications/' | relative_url }}">Publications</a>
