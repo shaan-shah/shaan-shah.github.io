@@ -22,7 +22,11 @@ picture img { display: block; width: 100%; height: auto; border-radius: 8px; }
 .directions { grid-area: directions; }
 .past { grid-area: past; margin-top: 18px; }
 .past p + p { margin-top: 16px; }
-.past .education { text-wrap: balance; }
+.past .education { text-wrap: pretty; }
+
+@media (min-width: 356px) {
+  .education .degree { display: inline-block; max-width: 100%; }
+}
 
 @media (max-width: 860px) {
   .about { grid-template-columns: minmax(0, 1fr) 192px; column-gap: 30px; }

@@ -29,8 +29,8 @@ description: Shaan Shah is a PhD student at UC San Diego studying how training d
   <p class="education">
     I started my PhD working on materials for <span class="together">low-power</span> computing
     (<a class="together" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12333431/" title="Kelvin Probe Force Microscopy Imaging of Plasticity in Hydrogenated Perovskite Nickelate Multilevel Neuromorphic Devices">ACS Nano</a>,
-    <a class="together" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13106037/" title="Protonic nickelate device networks for spatiotemporal neuromorphic computing">Nature Nanotechnology</a>) before shifting my focus to understanding <span class="together">model representations.</span>
-    <span class="together">Prior to that, I completed my</span> <span class="together">BTech in Electrical Engineering</span> <span class="together">at IIT Bombay.</span>
+    <a class="together" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13106037/" title="Protonic nickelate device networks for spatiotemporal neuromorphic computing">Nature Nanotechnology</a>) before shifting my focus to understanding model representations.
+    <span class="together">Prior to this,</span> <span class="together">I graduated from IIT Bombay</span> <span class="degree">with a Bachelor's in <span class="together">Electrical Engineering.</span></span>
   </p>
   <p>
     Outside the lab, I enjoy playing squash, surfing, and hiking. I am also a certified <span class="together">open-water</span> scuba diver.
