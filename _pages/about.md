@@ -6,7 +6,7 @@ description: Shaan Shah is a PhD student at UC San Diego studying how training d
 ---
 
 <p class="intro">
-  I am a PhD student at <span class="together">UC San Diego</span>, <span class="advisor">advised by <a class="together" href="https://neuroml.wiki/">Meenakshi Khosla</a>.</span>
+  I am a PhD student at <span class="together">UC San Diego</span>, <span class="advisor">advised by <a class="together" href="https://neuroml.wiki/">Prof. Meenakshi Khosla</a>.</span>
 </p>
 
 <p class="interests">
@@ -14,7 +14,7 @@ description: Shaan Shah is a PhD student at UC San Diego studying how training d
   More broadly, I am interested in the science of deep learning, particularly the interplay between <span class="together">pretraining and <abbr title="reinforcement learning">RL</abbr>.</span>
 </p>
 
-<p class="work">My recent work focuses on two <span class="together">research directions</span>:</p>
+<p class="work">My current work focuses on two directions I explored while visiting <a class="together" href="https://dlab.epfl.ch/">Prof. Bob West</a> and <a class="together" href="https://www.epfl.ch/labs/mlo/">Prof. Martin Jaggi</a> at EPFL <span class="together">this past fall:</span></p>
 <ul class="directions">
   <li>Designing pretraining data interventions to shape model personas and instill alignment from the beginning of training, with the goal of producing more robustly aligned downstream models.</li>
   <li>Exploring training methods to improve model alignment during <span class="together">reinforcement learning</span>.</li>

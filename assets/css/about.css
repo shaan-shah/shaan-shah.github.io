@@ -16,8 +16,9 @@
 picture { grid-area: photo; }
 picture img { display: block; width: 100%; height: auto; border-radius: 8px; }
 .intro { grid-area: intro; margin-bottom: 13px; }
+.advisor { white-space: nowrap; }
 .interests { grid-area: interests; margin-bottom: 14px; text-wrap: balance; }
-.work { grid-area: work; }
+.work { grid-area: work; text-wrap: balance; }
 .directions { grid-area: directions; }
 .past { grid-area: past; margin-top: 18px; }
 .past p + p { margin-top: 16px; }
@@ -35,9 +36,7 @@ picture img { display: block; width: 100%; height: auto; border-radius: 8px; }
   picture img { aspect-ratio: 1; border-radius: 50%; }
   .about h1 { margin-top: 13px; }
   .intro { margin-bottom: 15px; }
-  .advisor { white-space: nowrap; }
   .interests { margin-bottom: 18px; }
-  .work { text-wrap: balance; }
   .past { margin-top: 19px; }
   .past p { text-wrap: pretty; }
   .past p + p { margin-top: 15px; }
