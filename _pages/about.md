@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-description: Shaan Shah is a PhD student at UC San Diego studying how training data and optimization pressures shape the behaviour and generalization of language models.
+description: Shaan Shah is a PhD student at UC San Diego studying how training data and optimization pressures shape the behaviour, alignment and generalization of language models.
 ---
 
 <p class="intro">
@@ -10,7 +10,7 @@ description: Shaan Shah is a PhD student at UC San Diego studying how training d
 </p>
 
 <p class="interests">
-  I study how training data and optimization pressures shape the behaviour and generalization of <span class="together">language models</span>.
+  I study how training data and optimization pressures shape the behaviour, alignment and generalization of <span class="together">language models</span>.
   <span class="together">More broadly, I am</span> interested in the science of deep learning, particularly the interplay between <span class="together">pretraining and</span> <span class="together">post-training (especially <abbr title="reinforcement learning">RL</abbr>).</span>
 </p>
 
